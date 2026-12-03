@@ -38,8 +38,8 @@ I'm a BCA student passionate about web development and programming. I enjoy lear
 - C++
 
 ### Frontend Development
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 
 ### Backend Development
@@ -88,8 +88,7 @@ More projects coming soon!
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: Add your LinkedIn profile link here.
-- 🐙 GitHub: [My GitHub Profile](https://github.com/)
+- 💼 LinkedIn: www.linkedin.com/in/supriya-kumari-b3b438385
 
 ---
 
